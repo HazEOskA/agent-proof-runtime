@@ -1,23 +1,15 @@
 <p align="center">
-  <img src="docs/assets/file_00000000e3388210911e4d60f89b02fd.png" alt="APR — Agent Proof Runtime" width="960">
+  <img src="./docs/assets/osa-project-banner.svg" alt="AGENT PROOF RUNTIME: Run a bounded mission. Verify the record." width="1200" />
 </p>
-
-<p align="center"><strong>Observe. Prove. Protect.</strong></p>
 
 # Agent Proof Runtime
 
-[Case study and verification scope](https://osatechgpt.dev/engineering-evidence/#apr) · [Studium przypadku i zakres weryfikacji](https://osatechgpt.dev/pl/dowody-inzynierskie/#apr)
+**Run a bounded agent mission, export its evidence, and verify the bundle separately.** APR is a Python development sandbox for testing what ran, which checks passed, and whether a recorded bundle was modified.
 
-## In 5 seconds
+[Engineering case study](https://osatechgpt.dev/engineering-evidence/#apr) · [Studium przypadku po polsku](https://osatechgpt.dev/pl/dowody-inzynierskie/#apr) · [Build Week guide](./docs/BUILD_WEEK.md)
 
-**What it is**  
-APR is a proof runtime for autonomous AI work. It turns agent output into a verifiable evidence trail instead of a trust-me demo.
-
-**Why it exists**  
-Useful artifacts and pretty logs are not enough when you need to prove what ran, what passed, and what changed.
-
-**Where it comes from**  
-APR was built as the Agent Proof Runtime project around strict mission manifests, deterministic checks, Proof Bundles, Mission Control, Tamper Lab, and a live-validated GPT-5.6 path.
+> [!NOTE]
+> **Development sandbox.** The fixture exercises local verification without a provider key. `LOCAL_VERIFIED` is not hardware-backed attestation; `UNANCHORED` means this run has no external anchor.
 
 ## Core idea
 
@@ -40,7 +32,10 @@ APR does **not** claim hardware-backed trust. Its honest labels are:
 
 ## Quick start
 
+Python 3.11+. From the repository root in an activated virtual environment:
+
 ```bash
+python -m pip install -e .
 apr mission validate examples/build-week-mission.json
 apr run examples/build-week-mission.json \
   --provider fixture \
@@ -64,7 +59,9 @@ Anchor:  UNANCHORED
 - **Tamper Lab** — mutates a copy and proves detection works
 - **Mission Studio** — seven-agent pipeline behind one proof boundary
 
-## Live demo
+## Demo and deployment references
+
+Historical hosted URLs; availability is not asserted here.
 
 - Mission Control: <https://agent-proof-runtime-production.up.railway.app>
 - Health: <https://agent-proof-runtime-production.up.railway.app/health>
