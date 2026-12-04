@@ -6,6 +6,8 @@
 
 # Agent Proof Runtime
 
+[Case study and verification scope](https://osatechgpt.dev/engineering-evidence/#apr) · [Studium przypadku i zakres weryfikacji](https://osatechgpt.dev/pl/dowody-inzynierskie/#apr)
+
 ## In 5 seconds
 
 **What it is**  
