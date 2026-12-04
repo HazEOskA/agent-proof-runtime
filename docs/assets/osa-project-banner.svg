@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<title id="t">AGENT PROOF RUNTIME — 02 / EXECUTION &amp; VERIFICATION</title><desc id="d">Run a bounded mission. Verify the record.. MANIFEST → CHECKS → BUNDLE.</desc>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#90a0bf" stroke-opacity=".15"/></pattern><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#181e2a"/><stop offset="1" stop-color="#10121b"/></linearGradient></defs>
+<rect width="1200" height="340" rx="18" fill="#121620"/><rect x="1" y="1" width="1198" height="338" rx="18" fill="none" stroke="#3b4558"/>
+<path d="M755 1h425a18 18 0 0 1 18 18v302a18 18 0 0 1-18 18H755z" fill="url(#grid)"/><path d="M720 31v278" stroke="#404a5a"/>
+<path d="M47 29h33l9 15-9 15H47l-9-15z" fill="#23293a" stroke="#8de0c2"/><text x="64" y="49" text-anchor="middle" fill="#8de0c2" font-weight="bold" font-size="12" font-family="monospace">OSA</text>
+<text x="104" y="49" fill="#8de0c2" font-family="monospace" font-size="16" letter-spacing="3">02 / EXECUTION &amp; VERIFICATION</text>
+<text x="46" y="153" fill="#fcf9f2" font-family="Arial,sans-serif" font-weight="bold" font-size="50">AGENT PROOF RUNTIME</text>
+<text x="49" y="209" fill="#d0d7e4" font-family="Arial,sans-serif" font-size="26">Run a bounded mission. Verify the record.</text>
+<path d="M49 246h624" stroke="#3c4656"/><text x="49" y="282" fill="#8de0c2" font-family="monospace" font-size="16" letter-spacing="2">OBSERVE · PROVE · PROTECT</text>
+<path d="M812 156H1110" stroke="#8de0c2" stroke-opacity=".65" stroke-width="2" stroke-dasharray="4 7"/>
+<g transform="translate(805 156)"><rect x="-47" y="-45" width="94" height="90" rx="12" fill="url(#panel)" stroke="#8de0c2" stroke-opacity=".8"/><g fill="none" stroke="#8de0c2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M-9-13H4l6 6v20H-9zM3-13v7h7M-5 0H6m-11 5H6"/></g><text text-anchor="middle" y="72" fill="#e1e6f0" font-family="monospace" font-size="14">MANIFEST</text></g>
+<g transform="translate(956 156)"><rect x="-47" y="-45" width="94" height="90" rx="12" fill="url(#panel)" stroke="#8de0c2" stroke-opacity=".8"/><g fill="none" stroke="#8de0c2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M0-13 12-8v8c0 6-7 11-12 14C-5 11-12 6-12 0v-8zM-5 0-1 5l7-9"/></g><text text-anchor="middle" y="72" fill="#e1e6f0" font-family="monospace" font-size="14">CHECKS</text></g>
+<g transform="translate(1107 156)"><rect x="-47" y="-45" width="94" height="90" rx="12" fill="url(#panel)" stroke="#8de0c2" stroke-opacity=".8"/><g fill="none" stroke="#8de0c2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="m0-14 14 7-14 7-14-7zm-14 13L0 6l14-7M-14 5l14 7 14-7"/></g><text text-anchor="middle" y="72" fill="#e1e6f0" font-family="monospace" font-size="14">BUNDLE</text></g>
+<text x="1148" y="298" text-anchor="end" fill="#a2adbf" font-family="monospace" font-size="13" letter-spacing="2">OSATECHGPT / PROJECT SERIES</text>
+</svg>
